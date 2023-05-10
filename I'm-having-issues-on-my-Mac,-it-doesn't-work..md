@@ -1,0 +1,1 @@
+https://tauri.app/v1/references/webview-versions/#webkit-versions-in-safari
