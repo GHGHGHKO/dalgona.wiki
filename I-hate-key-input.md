@@ -1,6 +1,6 @@
 # How to declare environment variables
 
-## Windows 10 ~
+### Windows 10 ~
 
 To persist environment variables and keep them assigned even after a computer reboot, follow these steps in PowerShell:
 
@@ -13,7 +13,7 @@ To persist environment variables and keep them assigned even after a computer re
 Executing the above command will set the "TENOR_API_KEY" environment variable as a user environment variable, ensuring its persistence.
 Now, even if you reboot the computer, the "TENOR_API_KEY" environment variable will remain intact.
 
-## Mac os
+### Mac os
 
 macOS to set environment variables and ensure persistence even after reboot is by using the `launchctl setenv` command in the Terminal. Here is the command for this approach:
 
