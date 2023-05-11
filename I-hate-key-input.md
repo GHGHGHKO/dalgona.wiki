@@ -1,5 +1,11 @@
 # How to declare environment variables
 
+## priorities 
+The priorities are as follows:
+
+1. Environment Variables `TENOR_API_KEY`
+2. Text Box for entering a key
+
 ## Windows 10 ~
 
 To persist environment variables and keep them assigned even after a computer reboot, follow these steps in PowerShell:
