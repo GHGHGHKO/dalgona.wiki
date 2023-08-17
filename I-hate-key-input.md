@@ -20,7 +20,7 @@ To persist environment variables and keep them assigned even after a computer re
 [Environment]::SetEnvironmentVariable("TENOR_API_KEY", "Insert your Tenor Key", "User")
 ```
 
-Executing the above command will set the "TENOR_API_KEY" environment variable as a user environment variable, ensuring its persistence.
+Executing the above command will set the "TENOR_API_KEY" environment variable as a user environment variable, ensuring its persistence.  
 Now, even if you reboot the computer, the "TENOR_API_KEY" environment variable will remain intact.
 
 ## Mac os
