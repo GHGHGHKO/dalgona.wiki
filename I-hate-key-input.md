@@ -3,7 +3,7 @@
 ## priorities 
 The priorities are as follows:
 
-1. Environment Variables `TENOR_API_KEY`
+1. Environment Variables `TENOR_API_KEY` or `GIPHY_API_KEY`
 2. Text Box for entering a key
 
 ## Windows 10 ~
